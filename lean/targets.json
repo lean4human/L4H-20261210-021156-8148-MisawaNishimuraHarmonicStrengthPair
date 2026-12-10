@@ -24,6 +24,30 @@
           "value": "命题 3.2 给出有限非空调和强度的五点下界。猜想问指定恰有两个次数的复矩为零时，能否总以五个点达到该下界。"
         }
       },
+      "review": {
+        "boundary_cases": "The empty set has every moment zero and cannot give a finite prescribed strength. Equal indices and indices at most one fail the source hypotheses.",
+        "correspondence": {
+          "conclusion": "The whole least attainable cardinality for each admissible exact strength is asserted equal to five.",
+          "correspondence": "The frozen target uses Finset ℂ, the complex norm, a full set of vanishing power sums and the least naturally indexed attainable cardinality. These represent the source definitions on the quantified domain.",
+          "definitions": "The complex unit circle and power sums come from §1, pp. 2–3. The attainable minimum for exact strength comes from the opening of §3, p. 6.",
+          "hypotheses": "Both indices are greater than one and they are distinct. These integer indices correspond uniquely to natural numbers with the same bounds.",
+          "reviewer": "site-review-XoD6D9IUBMpANMhAi-TPybtvRtoZ1jIRBWehxUfHsPw",
+          "scope": "This request covers the universal equality of Conjecture 3.3. Proposition 3.4 proves its {2,3} case and Problem 3.15 asks for the exact minimum for each pair.",
+          "source_statement": "Conjecture 3.3, arXiv:2505.06893v2, §3, printed and PDF p. 6, asserts N({p,q},2) = 5 for distinct integers p and q greater than one."
+        },
+        "dependencies": "The correspondence uses the complex moment characterization in §1 and existence in Theorem B. The frozen target imports Mathlib. The separately prepared disproof imports the registered TrureTuring module.",
+        "domains": "The points form a finite complex set in the unit circle. The paper indexes moments by positive integers. Lean includes zero, whose moment is nonzero for every nonempty finite set.",
+        "evidence": {
+          "audit_sha256": "62248ef4d797c6dc7c93a9ac804562d7279624bfe7930f6063027a3f1d0dba52",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4e06030fb7a73b1b70ec51ae9aea7e23c395e08e37ab2ccdc698b1d984f3e568"
+        },
+        "nonvacuity": "Theorem B realizes every finite set of positive degrees and gives an attainable size of 25 for every pair. A nonempty set of natural-number sizes has an attained minimum.",
+        "preparer": "site-publication-6734e1f387bffd8a9f74facfde6586ae100b382b",
+        "reviewer": "site-review-XoD6D9IUBMpANMhAi-TPybtvRtoZ1jIRBWehxUfHsPw",
+        "source_sha256": "110b3e77ff0f40a9e265de8639471728c3c78e8938c74642d9544f1ae76da2b3",
+        "target_digest": "8596695eda46711d9a2edeb0b04c3f394adca2dac15abcf8c70efd924ddca5a7"
+      },
       "source": {
         "authors": [
           "Ryutaro Misawa",
@@ -35,7 +59,7 @@
         "revision": "6734e1f387bffd8a9f74facfde6586ae100b382b",
         "sha256": "110b3e77ff0f40a9e265de8639471728c3c78e8938c74642d9544f1ae76da2b3"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8596695eda46711d9a2edeb0b04c3f394adca2dac15abcf8c70efd924ddca5a7"
     }
   }
