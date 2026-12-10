@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-021156-8148-MisawaNishimuraHarmonicStrengthPair",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Identify the unit circle with $S^1=\\{z\\in\\mathbb{C}:|z|=1\\}$. For each positive integer $k$ and each nonempty finite set $X\\subseteq S^1$, define\n\n$$\nP_k(X)=\\sum_{x\\in X}x^k,\\qquad\n\\operatorname{Hst}(X)=\\{k\\in\\mathbb{Z}_{>0}:P_k(X)=0\\}.\n$$\n\nFor every nonempty finite set $T$ of positive integers, take the minimum over nonempty finite sets $X\\subseteq S^1$\n\n$$\nN(T,2)=\\min\\bigl\\{|X|:X\\subseteq S^1,\\\n\\operatorname{Hst}(X)=T\\bigr\\}.\n$$\n\nIs $N(\\{p,q\\},2)=5$ for every pair of distinct integers $p,q>1$?",
+          "title": "Misawa–Nishimura Conjecture 3.3 on the minimum size for pairs of harmonic degrees",
+          "value": "Proposition 3.2 gives a lower bound of five points for every finite nonempty harmonic strength. The conjecture asks whether two prescribed vanishing degrees always attain that bound while all other positive-degree moments stay nonzero."
+        },
+        "zh": {
+          "statement": "将单位圆记为 $S^1=\\{z\\in\\mathbb{C}:|z|=1\\}$。对每个正整数 $k$ 和每个非空有限点集 $X\\subseteq S^1$，定义复矩和调和强度\n\n$$\nP_k(X)=\\sum_{x\\in X}x^k,\\qquad\n\\operatorname{Hst}(X)=\\{k\\in\\mathbb{Z}_{>0}:P_k(X)=0\\}.\n$$\n\n对每个非空有限正整数集 $T$，在所有非空有限点集 $X\\subseteq S^1$ 中取最小值\n\n$$\nN(T,2)=\\min\\bigl\\{|X|:X\\subseteq S^1,\\\n\\operatorname{Hst}(X)=T\\bigr\\}.\n$$\n\n对任意不同的整数 $p,q>1$，是否都有 $N(\\{p,q\\},2)=5$？",
+          "title": "Misawa–Nishimura 猜想 3.3（调和强度恰含两个次数时的最小点数）",
+          "value": "命题 3.2 给出有限非空调和强度的五点下界。猜想问指定恰有两个次数的复矩为零时，能否总以五个点达到该下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ryutaro Misawa",
+          "Yusaku Nishimura"
+        ],
+        "locator": "§3, Conjecture 3.3, printed and PDF p. 6. The definition of N(T, 2) appears at the start of §3. The moment definition of harmonic strength is at the close of §1, pp. 2–3.",
+        "path": "README.md",
+        "prior_credit": "Misawa and Nishimura pose Conjecture 3.3 and prove the case {2, 3} in Proposition 3.4. The cited TrureTuring declaration refutes the universal equality using the pair {2, 4}.",
+        "revision": "6734e1f387bffd8a9f74facfde6586ae100b382b",
+        "sha256": "110b3e77ff0f40a9e265de8639471728c3c78e8938c74642d9544f1ae76da2b3"
+      },
+      "state": "preparing",
+      "target_digest": "8596695eda46711d9a2edeb0b04c3f394adca2dac15abcf8c70efd924ddca5a7"
+    }
+  }
 }
