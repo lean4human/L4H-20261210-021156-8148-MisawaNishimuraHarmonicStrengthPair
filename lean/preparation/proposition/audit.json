@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty Finset satisfies the norm test vacuously, but all its moments vanish and its strength is all degrees.",
+      "clause": "unit-circle-and-finite-sets",
+      "conclusion": "The elementwise norm predicate is exactly membership of X in the family of unit-circle subsets.",
+      "definitions": "Finset ℂ represents a finite set of distinct complex points and OnUnitCircle tests ‖x‖ = 1.",
+      "dependencies": "The real modulus here is the Mathlib norm on ℂ, as in the geometric identification in §1.",
+      "hypotheses": "A realizing set is required to satisfy OnUnitCircle in the conjunction defining attainable sizes.",
+      "nonvacuity": "The paper explicitly supplies a nonempty realizing unit-circle set for every two-element degree set in Theorem B.",
+      "quantifiers": "The modulus condition is imposed on every element of the chosen finite point set.",
+      "scope_and_credit": "Misawa and Nishimura identify the complex unit circle at the end of §1 on printed page 2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At k = 0 the Lean sum is the complex cast of the cardinality, which is nonzero for nonempty X.",
+      "clause": "complex-moment",
+      "conclusion": "The moment has complex values and the formula retains the full sum with exponent k.",
+      "definitions": "The expression ∑ x ∈ X, x ^ k gives the same complex power sum as P_k(X) in the paper.",
+      "dependencies": "Mathlib supplies natural powers of complex numbers and finite sums with the usual additive operation.",
+      "hypotheses": "The displayed formula uses positive k in the source and appears under the unit-circle finite-set convention.",
+      "nonvacuity": "Theorem B supplies finite nonempty sets in the scope of the conjecture, where these power sums are defined.",
+      "quantifiers": "For each degree k the sum ranges over every x in the finite set X exactly once.",
+      "scope_and_credit": "The paper gives the moment formula in §1 on pages 2–3 and uses it to characterize harmonic strength.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The extra Lean index zero is absent from the strength of every nonempty finite set, since its zero-degree moment is the cardinality.",
+      "clause": "full-harmonic-strength",
+      "conclusion": "The equality forces vanishing at precisely the prescribed degrees and excludes every further vanishing moment.",
+      "definitions": "Membership in harmonicStrength X is equivalent to vanishing of the complex moment at the indexed degree.",
+      "dependencies": "The passage from real harmonic polynomials to the complex moment on the circle is cited in §1 as Hong [2, Lemma 1].",
+      "hypotheses": "For the conjecture the realizing set must have strength equal to the prescribed two-element set.",
+      "nonvacuity": "The empty set has strength Set.univ and so cannot witness a prescribed two-element strength.",
+      "quantifiers": "The set comprehension checks every degree and exact equality later fixes membership and nonmembership.",
+      "scope_and_credit": "The source uses positive degrees by its page 1 convention and stresses exactness again in Remark 3.5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a nonempty finite positive T, the empty Finset contributes no size because every positive moment of it vanishes.",
+      "clause": "minimum-attainable-size",
+      "conclusion": "The least attainable number gives both a lower bound for every witness size and an attained value.",
+      "definitions": "The natural-number sInf of attainable sizes represents the minimum of this nonempty set of cardinalities.",
+      "dependencies": "Theorem B ensures nonemptiness and the well order of ℕ ensures a least attained size. Proposition 3.2 supplies the lower bound five.",
+      "hypotheses": "Witnesses belong to Finset ℂ, lie on the unit circle, have exact strength T, and have size n.",
+      "nonvacuity": "Theorem B gives a realization of size 5 raised to the size of T and hence gives size 25 for every allowed pair.",
+      "quantifiers": "For each eligible T, the minimum runs over cardinalities having at least one exact realization.",
+      "scope_and_credit": "The definition appears at the start of §3. The Lean helper accepts arbitrary Set ℕ and the correspondence applies on the source domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Pairs containing degree one or equal entries are outside the source conjecture. In particular every witness in scope has a nonzero first moment.",
+      "clause": "indices-and-exactness",
+      "conclusion": "The minimum is taken for exact equality of harmonicStrength with the pair, so every other positive-degree moment stays nonzero.",
+      "definitions": "The literal {p, q} is the unordered two-element set of degrees for the exact-strength minimum.",
+      "dependencies": "An integer greater than one has a unique natural-number representative with the same inequality.",
+      "hypotheses": "The Lean hypotheses 1 < p, 1 < q and p ≠ q capture exactly the allowed integer pairs.",
+      "nonvacuity": "The indices 2 and 3 satisfy all three hypotheses and Proposition 3.4 proves that instance.",
+      "quantifiers": "The target universally quantifies p and q, with both strict bounds and distinctness in the antecedent.",
+      "scope_and_credit": "Conjecture 3.3 supplies the domain and Remark 3.5 expressly requires exclusion of extra vanishing moments.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equation specifies an attained minimum and therefore rules out any smaller exact realization.",
+      "clause": "universal-equality-five",
+      "conclusion": "The target fixes the positive equality to five, as stated in Conjecture 3.3. The proof submission takes its negation.",
+      "definitions": "The minimumSize expression uses the cardinalities of exact unit-circle realizations of the pair.",
+      "dependencies": "This clause uses the unit-circle predicate, full set of vanishing moments, and natural-number minimum audited above.",
+      "hypotheses": "Distinctness and the two strict bounds precede the equality as implications in wishpool_target_prop.",
+      "nonvacuity": "Theorem B provides an attainable size for each pair and Proposition 3.4 establishes equality for {2,3}.",
+      "quantifiers": "The single equality is asserted for every pair of distinct integers strictly greater than one.",
+      "scope_and_credit": "The conjecture is Misawa and Nishimura’s. TrureTuring supplies the fixed refutation at {2,4}, while Problem 3.15 asks for all exact values.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4e06030fb7a73b1b70ec51ae9aea7e23c395e08e37ab2ccdc698b1d984f3e568",
+  "repository": "lean4human/L4H-20261210-021156-8148-MisawaNishimuraHarmonicStrengthPair",
+  "reviewer_operation": "site-review-XoD6D9IUBMpANMhAi-TPybtvRtoZ1jIRBWehxUfHsPw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The six clauses account for the complex unit circle, the finite power sums, the full vanishing-degree set, the exact-strength minimum, the three index hypotheses, and the universal equality to five. The zero-degree and empty-set boundary checks identify the paper’s positive-degree convention with Lean on all eligible inputs. Theorem B gives an attainable cardinality for every pair under review, so the natural-number infimum gives the paper’s minimum. The statement is credited to Misawa and Nishimura and retains the paper’s positive direction.",
+  "source_digest": "110b3e77ff0f40a9e265de8639471728c3c78e8938c74642d9544f1ae76da2b3",
+  "target_id": "proposition"
+}
